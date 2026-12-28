@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeBite · Política de Privacidade</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<p><a href="#pt">Português</a> · <a href="#en">English</a></p>
+
+<section id="pt" lang="pt-BR">
+<h1>Política de Privacidade — SafeBite</h1>
+<p class="data">Última atualização: 12 de dezembro de 2026</p>
+<p>O SafeBite ("app") ajuda famílias a verificar alérgenos e restrições alimentares em produtos e receitas. Esta política explica quais dados o app usa, para quê e quais são os seus direitos.</p>
+<p><strong>Responsável (controlador):</strong> OliverTech — contato: <a href="mailto:amzempresasonline@gmail.com">amzempresasonline@gmail.com</a></p>
+<h2>Resumo</h2>
+<ul><li>Não exigimos cadastro nem login.</li><li>Os perfis da família (nomes, restrições, observações de saúde), a despensa e o histórico ficam <strong>somente no seu aparelho</strong>.</li><li>Para responder às suas buscas, o app envia <strong>apenas</strong> o código de barras ou o termo pesquisado — nunca nomes, restrições ou dados dos perfis.</li><li>Os anúncios em vídeo (opcionais, para desbloquear receitas) são do Google AdMob, que pode usar o ID de publicidade do aparelho. Quando a lei exige, pedimos o seu consentimento antes.</li><li>Se o app falhar, um relatório técnico do erro é enviado ao Google Firebase para que possamos corrigir — sem nomes, restrições ou dados dos perfis.</li><li>Não vendemos dados.</li></ul>
+<h2>1. Dados que ficam no seu aparelho</h2>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Dado</th><th>Para quê</th></tr></thead>
+<tbody>
+<tr><td>Perfis da família: nome, observações/diagnóstico e restrições alimentares</td><td>Avaliar se um produto ou receita é compatível com cada pessoa</td></tr>
+<tr><td>Itens da despensa, receitas salvas e desbloqueadas</td><td>Mostrar sua despensa e sugerir receitas</td></tr>
+<tr><td>Histórico de produtos consultados</td><td>Mostrar as consultas recentes na tela inicial</td></tr>
+<tr><td>Idioma escolhido</td><td>Exibir o app no seu idioma</td></tr>
+</tbody></table></div>
+<p>As restrições alimentares e observações podem ser <strong>dados pessoais sensíveis (saúde)</strong>. Elas são tratadas apenas no aparelho, com base no seu consentimento ao cadastrá-las, e <strong>não são enviadas</strong> a nós nem a terceiros. Se o backup do Android estiver ativado no seu aparelho, esses dados podem ser incluídos no backup criptografado da sua Conta Google, conforme as configurações do aparelho e a política do Google.</p>
+<h2>2. Dados enviados para responder às suas consultas</h2>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>O que é enviado</th><th>Para quem</th><th>Quando</th></tr></thead>
+<tbody>
+<tr><td>Código de barras do produto</td><td><a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a> (base pública e colaborativa de alimentos)</td><td>Quando você toca em "Buscar produto"</td></tr>
+<tr><td>Termos de busca de receitas e ingredientes da despensa escolhidos</td><td>Funções do SafeBite no Google Cloud (Firebase), que consultam o <a href="https://www.themealdb.com/">TheMealDB</a></td><td>Na aba Receitas</td></tr>
+<tr><td>Termos de busca de alimentos</td><td>Funções do SafeBite no Google Cloud, que consultam o <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a></td><td>Ao adicionar alimentos à despensa</td></tr>
+</tbody></table></div>
+<p>Essas consultas não contêm nomes, restrições ou qualquer dado dos perfis. Os servidores envolvidos (incluindo os nossos, no Google Cloud) registram dados técnicos da conexão, como endereço IP, data e hora, em logs de segurança e funcionamento. Nos nossos servidores esses logs são mantidos por até 30 dias e não são usados para identificar você.</p>
+<h3>Tradução no aparelho (Google ML Kit)</h3>
+<p>Receitas, nomes de alimentos e listas de ingredientes em outro idioma são traduzidos <strong>no próprio aparelho</strong> pelo Google ML Kit: o texto traduzido não é enviado a nenhum servidor. Na primeira vez que um idioma é usado, o app baixa do Google o modelo de tradução desse idioma (cerca de 30 MB). O ML Kit pode enviar ao Google dados técnicos de uso e desempenho (como modelo do aparelho, versão do app e medidas de funcionamento), sem o conteúdo traduzido. A tradução é automática e pode conter erros: para alérgenos, vale sempre o texto original da embalagem, que o app continua mostrando.</p>
+<h2>3. Verificação de integridade (Firebase App Check)</h2>
+<p>Para impedir que robôs ou apps falsos usem as nossas funções, o app usa o Firebase App Check com a Play Integrity API do Google. Ela envia ao Google informações técnicas sobre a integridade do aparelho e da instalação do app. Veja a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<h3>Relatórios de falhas (Firebase Crashlytics)</h3>
+<p>Quando o app trava ou apresenta um erro, ele envia ao Firebase Crashlytics, do Google, um relatório técnico: o ponto do código em que a falha ocorreu, modelo do aparelho, versão do Android e do app, idioma, memória e espaço livres, data e hora, e um identificador aleatório da instalação. O relatório <strong>não inclui</strong> nomes, restrições, observações de saúde, despensa nem histórico. Usamos esses relatórios somente para encontrar e corrigir falhas; o Google os guarda por até 90 dias.</p>
+<h2>4. Câmera</h2>
+<p>A câmera é usada <strong>somente</strong> para ler códigos de barras, quando você abre o leitor. As imagens são processadas no próprio aparelho e não são gravadas nem enviadas. Você pode negar a permissão e digitar o código manualmente.</p>
+<h2>5. Anúncios (Google AdMob)</h2>
+<p>Algumas receitas podem ser desbloqueadas assistindo a um vídeo de anúncio — é sempre opcional. Os anúncios são fornecidos pelo Google AdMob, que pode coletar e usar:</p>
+<ul><li>o identificador de publicidade do aparelho (ID de publicidade);</li><li>dados de interação com os anúncios;</li><li>localização aproximada derivada do endereço IP;</li><li>dados de diagnóstico e desempenho;</li></ul>
+<p>para exibir anúncios, medir resultados e prevenir fraudes. Quando a lei exige (por exemplo, na União Europeia, no Espaço Econômico Europeu, no Reino Unido, na Suíça e em alguns estados dos EUA), o app mostra uma mensagem de consentimento antes de carregar anúncios. Você pode mudar a escolha a qualquer momento em <strong>Família → Configurações → Privacidade dos anúncios</strong>. Você também pode redefinir ou excluir o ID de publicidade nas configurações do Android. Saiba mais em <a href="https://policies.google.com/technologies/partner-sites">Como o Google usa informações de sites ou apps que usam os nossos serviços</a>.</p>
+<p>Os dados dos perfis da família (nomes, restrições, observações) <strong>nunca</strong> são usados para escolher anúncios.</p>
+<h2>6. Bases legais (LGPD)</h2>
+<ul><li><strong>Consentimento</strong> — para os dados de saúde que você cadastra nos perfis e, onde exigido, para anúncios personalizados.</li><li><strong>Execução do serviço que você pediu</strong> — para enviar o código de barras ou o termo de busca e mostrar o resultado.</li><li><strong>Legítimo interesse</strong> — para a segurança das funções (App Check e logs técnicos), a correção de falhas (relatórios de erro) e anúncios não personalizados.</li></ul>
+<h2>7. Compartilhamento</h2>
+<p>Compartilhamos apenas o estritamente necessário com os serviços listados acima (Open Food Facts, TheMealDB, USDA, Google/Firebase e Google AdMob), que podem processar dados fora do Brasil, com as salvaguardas previstas em suas próprias políticas. Não vendemos nem alugamos dados pessoais.</p>
+<h2>8. Retenção e exclusão</h2>
+<ul><li>Dados no aparelho: ficam até você apagá-los. Remova perfis e itens no próprio app, limpe os dados do app nas configurações do Android ou desinstale-o.</li><li>Logs técnicos nos nossos servidores: até 30 dias.</li><li>Relatórios de falhas (Firebase Crashlytics): até 90 dias.</li><li>Dados tratados pelo Google AdMob e pelos demais serviços: conforme as políticas de cada um.</li></ul>
+<p>Instruções detalhadas: <a href="https://alessandrobonovox.github.io/safebite-data-deletion.html">Exclusão de dados</a>.</p>
+<h2>9. Seus direitos</h2>
+<p>Pela LGPD (e, quando aplicável, pelo GDPR), você pode pedir confirmação de tratamento, acesso, correção, anonimização, portabilidade, exclusão, informação sobre compartilhamento e revogação do consentimento. Como os dados pessoais ficam no seu aparelho, a maioria desses direitos pode ser exercida diretamente no app. Para qualquer pedido ou dúvida, escreva para <a href="mailto:amzempresasonline@gmail.com">amzempresasonline@gmail.com</a> — respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<h2>10. Crianças</h2>
+<p>O app é destinado a adultos responsáveis pela alimentação da família e não é direcionado a crianças. Perfis de crianças são criados e mantidos pelos responsáveis e ficam apenas no aparelho.</p>
+<h2>11. Aviso de saúde</h2>
+<p>As informações vêm de bases públicas e são analisadas automaticamente; podem estar incompletas, erradas ou desatualizadas. <strong>Sempre confira o rótulo da embalagem.</strong> O SafeBite não substitui orientação médica ou nutricional. Veja o <a href="https://alessandrobonovox.github.io/safebite-health.html">Aviso de saúde</a>.</p>
+<h2>12. Alterações</h2>
+<p>Mudanças nesta política serão publicadas nesta página, com nova data de atualização. Mudanças importantes também serão avisadas no app ou na página do app no Google Play.</p>
+</section>
+
+<hr style="border:0;border-top:1px solid var(--borda);margin:48px 0">
+
+<section id="en" lang="en">
+<h1>Privacy Policy — SafeBite</h1>
+<p class="data">Last updated: December 12, 2026</p>
+<p>SafeBite ("the app") helps families check allergens and dietary restrictions in products and recipes. This policy explains which data the app uses, why, and what your rights are.</p>
+<p><strong>Controller:</strong> OliverTech — contact: <a href="mailto:amzempresasonline@gmail.com">amzempresasonline@gmail.com</a></p>
+<h2>Summary</h2>
+<ul><li>No sign-up or login is required.</li><li>Family profiles (names, restrictions, health notes), the pantry and the history stay <strong>only on your device</strong>.</li><li>To answer your searches, the app sends <strong>only</strong> the barcode or the search term — never names, restrictions or profile data.</li><li>Optional video ads (to unlock recipes) are served by Google AdMob, which may use the device's advertising ID. Where the law requires it, we ask for your consent first.</li><li>If the app crashes, a technical error report is sent to Google Firebase so we can fix it — without names, restrictions or profile data.</li><li>We do not sell data.</li></ul>
+<h2>1. Data that stays on your device</h2>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Data</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Family profiles: name, notes/diagnosis and dietary restrictions</td><td>Check whether a product or recipe suits each person</td></tr>
+<tr><td>Pantry items, saved and unlocked recipes</td><td>Show your pantry and suggest recipes</td></tr>
+<tr><td>History of looked-up products</td><td>Show recent lookups on the home screen</td></tr>
+<tr><td>Chosen language</td><td>Show the app in your language</td></tr>
+</tbody></table></div>
+<p>Dietary restrictions and notes may be <strong>sensitive (health) personal data</strong>. They are processed only on the device, based on your consent when you enter them, and are <strong>not sent</strong> to us or to third parties. If Android backup is turned on, this data may be included in your Google Account's encrypted backup, according to your device settings and Google's policy.</p>
+<h2>2. Data sent to answer your lookups</h2>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>What is sent</th><th>To whom</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Product barcode</td><td><a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a> (public, collaborative food database)</td><td>When you tap "Search product"</td></tr>
+<tr><td>Recipe search terms and the pantry ingredients you choose</td><td>SafeBite functions on Google Cloud (Firebase), which query <a href="https://www.themealdb.com/">TheMealDB</a></td><td>In the Recipes tab</td></tr>
+<tr><td>Food search terms</td><td>SafeBite functions on Google Cloud, which query <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a></td><td>When adding foods to the pantry</td></tr>
+</tbody></table></div>
+<p>These lookups contain no names, restrictions or profile data. The servers involved (including ours on Google Cloud) record technical connection data such as IP address, date and time in security and operation logs. On our servers these logs are kept for up to 30 days and are not used to identify you.</p>
+<h3>On-device translation (Google ML Kit)</h3>
+<p>Recipes, food names and ingredient lists in another language are translated <strong>on the device itself</strong> by Google ML Kit: the translated text is not sent to any server. The first time a language is used, the app downloads that language's translation model from Google (about 30 MB). ML Kit may send Google technical usage and performance data (such as device model, app version and performance metrics), without the translated content. Translation is automatic and may contain mistakes: for allergens, the original package text, which the app keeps showing, always prevails.</p>
+<h2>3. Integrity check (Firebase App Check)</h2>
+<p>To stop bots and fake apps from using our functions, the app uses Firebase App Check with Google's Play Integrity API, which sends Google technical information about the integrity of the device and the app installation. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+<h3>Crash reports (Firebase Crashlytics)</h3>
+<p>When the app crashes or hits an error, it sends Google's Firebase Crashlytics a technical report: where in the code the failure happened, device model, Android and app version, language, free memory and storage, date and time, and a random installation identifier. The report does <strong>not</strong> include names, restrictions, health notes, the pantry or the history. We use these reports only to find and fix failures; Google keeps them for up to 90 days.</p>
+<h2>4. Camera</h2>
+<p>The camera is used <strong>only</strong> to read barcodes, when you open the scanner. Images are processed on the device and are neither stored nor sent. You can deny the permission and type the code instead.</p>
+<h2>5. Ads (Google AdMob)</h2>
+<p>Some recipes can be unlocked by watching a video ad — always optional. Ads are served by Google AdMob, which may collect and use:</p>
+<ul><li>the device's advertising ID;</li><li>ad interaction data;</li><li>approximate location derived from the IP address;</li><li>diagnostic and performance data;</li></ul>
+<p>to show ads, measure results and prevent fraud. Where the law requires it (for example in the European Union/EEA, the United Kingdom, Switzerland and some US states), the app shows a consent message before loading ads. You can change your choice at any time under <strong>Family → Settings → Ad privacy settings</strong>, and you can reset or delete the advertising ID in Android settings. Learn more at <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
+<p>Family profile data (names, restrictions, notes) is <strong>never</strong> used to choose ads.</p>
+<h2>6. Legal bases</h2>
+<ul><li><strong>Consent</strong> — for the health data you enter in profiles and, where required, for personalized ads.</li><li><strong>Providing the service you asked for</strong> — sending the barcode or search term and showing the result.</li><li><strong>Legitimate interests</strong> — security of our functions (App Check and technical logs), fixing failures (crash reports) and non-personalized ads.</li></ul>
+<h2>7. Sharing</h2>
+<p>We share only what is strictly needed with the services listed above (Open Food Facts, TheMealDB, USDA, Google/Firebase and Google AdMob), which may process data outside your country under the safeguards in their own policies. We do not sell or rent personal data.</p>
+<h2>8. Retention and deletion</h2>
+<ul><li>Data on the device: kept until you delete it. Remove profiles and items in the app, clear the app's data in Android settings, or uninstall it.</li><li>Technical logs on our servers: up to 30 days.</li><li>Crash reports (Firebase Crashlytics): up to 90 days.</li><li>Data processed by Google AdMob and the other services: according to their own policies.</li></ul>
+<p>Step-by-step instructions: <a href="https://alessandrobonovox.github.io/safebite-data-deletion.html#en">Data deletion</a>.</p>
+<h2>9. Your rights</h2>
+<p>Under the Brazilian LGPD, the GDPR and similar laws you may ask for access, correction, deletion, portability, information about sharing, and withdraw consent. Because personal data stays on your device, most of these rights can be exercised directly in the app. For any request or question, write to <a href="mailto:amzempresasonline@gmail.com">amzempresasonline@gmail.com</a> — we reply within 15 days. You may also complain to your data protection authority.</p>
+<h2>10. Children</h2>
+<p>The app is meant for adults who manage the family's food and is not directed at children. Children's profiles are created and kept by their parents or guardians and stay on the device.</p>
+<h2>11. Health notice</h2>
+<p>Information comes from public databases and is analysed automatically; it may be incomplete, wrong or out of date. <strong>Always check the package label.</strong> SafeBite does not replace medical or nutritional advice. See the <a href="https://alessandrobonovox.github.io/safebite-health.html#en">Health notice</a>.</p>
+<h2>12. Changes</h2>
+<p>Changes to this policy will be published on this page with a new date. Significant changes will also be announced in the app or on its Google Play page.</p>
+</section>
+</main>
+</body>
+</html>
